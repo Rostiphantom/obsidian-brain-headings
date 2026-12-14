@@ -1,0 +1,10 @@
+{
+  "id": "brain-headings",
+  "name": "Brain Headings",
+  "version": "0.1.0",
+  "minAppVersion": "1.5.0",
+  "description": "Sorts every heading in your vault into a region of a glowing 3D brain. Each folder gets its own lobe; click a node to jump to that heading.",
+  "author": "Rostiphantom",
+  "authorUrl": "https://github.com/Rostiphantom",
+  "isDesktopOnly": false
+}

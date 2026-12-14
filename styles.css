@@ -1,0 +1,164 @@
+.brain-headings-view {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+.brain-headings-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  overflow: hidden;
+  background: #09080c;
+  color: #e6e4ee;
+  font-family: var(--font-interface, system-ui, sans-serif);
+  user-select: none;
+  isolation: isolate;
+}
+
+.brain-headings-root .bh-canvas {
+  position: absolute;
+  inset: 0;
+  cursor: grab;
+  touch-action: none;
+}
+
+.brain-headings-root .bh-canvas:active {
+  cursor: grabbing;
+}
+
+.brain-headings-root .bh-hud {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  z-index: 2;
+  pointer-events: none;
+  font-family: var(--font-monospace, ui-monospace, monospace);
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  color: rgba(220, 230, 255, 0.8);
+}
+
+.brain-headings-root .bh-search {
+  position: absolute;
+  top: 10px;
+  right: 14px;
+  z-index: 3;
+  width: 220px;
+  padding: 5px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  background: rgba(20, 18, 28, 0.75);
+  color: #e6e4ee;
+  font-family: var(--font-monospace, ui-monospace, monospace);
+  font-size: 11px;
+  backdrop-filter: blur(6px);
+}
+
+.brain-headings-root .bh-search:focus {
+  outline: none;
+  border-color: rgba(140, 170, 255, 0.55);
+  box-shadow: 0 0 0 2px rgba(110, 140, 255, 0.18);
+}
+
+.brain-headings-root .bh-legend {
+  position: absolute;
+  left: 14px;
+  bottom: 14px;
+  z-index: 3;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-width: 300px;
+}
+
+.brain-headings-root .bh-chip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 9px 4px 7px;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 6px;
+  background: rgba(16, 14, 22, 0.7);
+  cursor: pointer;
+  backdrop-filter: blur(6px);
+  transition: border-color 120ms ease, background 120ms ease;
+}
+
+.brain-headings-root .bh-chip:hover {
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.brain-headings-root .bh-chip.is-active {
+  border-color: rgba(255, 255, 255, 0.45);
+  background: rgba(40, 36, 56, 0.85);
+}
+
+.brain-headings-root .bh-chip-dot {
+  flex: none;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+}
+
+.brain-headings-root .bh-chip-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+  min-width: 0;
+}
+
+.brain-headings-root .bh-chip-name {
+  font-family: var(--font-monospace, ui-monospace, monospace);
+  font-size: 10px;
+  letter-spacing: 1.2px;
+  text-transform: uppercase;
+  color: #eef0f8;
+}
+
+.brain-headings-root .bh-chip-sub {
+  font-size: 11px;
+  color: rgba(210, 214, 230, 0.6);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.brain-headings-root .bh-tooltip {
+  position: absolute;
+  z-index: 4;
+  display: none;
+  max-width: 250px;
+  padding: 7px 10px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 6px;
+  background: rgba(14, 12, 20, 0.92);
+  pointer-events: none;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.5);
+}
+
+.brain-headings-root .bh-tip-title {
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.brain-headings-root .bh-tip-meta {
+  margin-top: 2px;
+  font-family: var(--font-monospace, ui-monospace, monospace);
+  font-size: 10px;
+  letter-spacing: 0.6px;
+}
+
+.brain-headings-root .bh-help {
+  position: absolute;
+  right: 16px;
+  bottom: 14px;
+  z-index: 2;
+  pointer-events: none;
+  font-family: var(--font-monospace, ui-monospace, monospace);
+  font-size: 9.5px;
+  letter-spacing: 1px;
+  color: rgba(200, 208, 230, 0.45);
+  white-space: pre;
+}

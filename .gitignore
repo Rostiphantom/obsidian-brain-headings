@@ -1,0 +1,8 @@
+# Per-vault settings written by Obsidian; never commit them
+data.json
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+.vscode/
+node_modules/
